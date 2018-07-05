@@ -136,3 +136,8 @@ cd $WorkPath (自己的工作目录)
 sudo git clone https://github.com/lexin-fintech/dubbo-php-framework.git
 ```   
 
+###composer 安装
+```bash
+sudo curl -sS http://install.phpcomposer.com/installer | php
+php composer.phar install  (普通用户安装依赖)
+``` 
