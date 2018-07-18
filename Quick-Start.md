@@ -330,7 +330,7 @@ worker_num = 2
 ; daemonize 
 daemonize = true 
 ;max_request  
-max_request = 1  
+max_request = 10000  
 ```
 **demo-provider/config/log4php.xml** 
 ```php  
